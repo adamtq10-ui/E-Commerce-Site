@@ -1,0 +1,120 @@
+:root{
+    --color-dark: #0E1422;
+    --color-white: #F6F6F6;
+    --color-gray: #5C5F6A;
+    --font-inter: 'Inter', sans-serif;
+}
+body{
+    padding: 0;
+    margin: 0;
+    border-spacing: border-box;
+}
+
+.notification{
+    background-color: var(--color-dark);
+    color: var(--color-white);
+    font-family: var(--font-inter);
+    font-size: 14px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-inter);
+    width: auto;
+}
+#order{
+    background-color: var(--color-dark);
+    color: var(--color-white);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-family: var(--font-inter);
+    font-size: 14px;
+    font-weight: 500;
+}
+    
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 162px;
+    padding-right: 162px;
+    padding-top: 1rem;
+}
+.nav-links{
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+}
+.nav-links a{
+    color: var(--color-gray);
+    font-family: var(--font-inter);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.searchPanel{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+input{
+    border: 1px solid var(--color-gray);
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-family: var(--font-inter);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 175%;
+}
+
+.cart{
+    background-color: var(--color-white);
+    padding: 12px 12px;
+    font-family: var(--font-inter);
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 100%;
+    margin: 34.5px auto;   
+    max-width: 1440px;    
+    width: 90%;
+    
+}
+
+
+.container{
+    width: 85%;
+    margin: 0 auto;
+}
+
+
+.cart h1{
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 8px;
+   
+}
+
+
+.ecommerce-path{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--color-gray);
+    font-family: var(--font-inter);
+    font-weight: 500;
+    line-height: 175%;
+    padding: 8px 2px 8px 2px ;
+}
+
+.ecommerce-path .active{
+    color: var(--color-dark);
+    font-weight: 500;
+    font-size: 14px;
+}
